@@ -1,6 +1,6 @@
 ### [Home](https://github.com/suisuisi/gamegirl/wiki)
 ### User Guides
-* [What is it?](WhatIsThis)
+* [What is it?](What Is This)
 * [FAQ](FaQ)
 * [Board overview](TheBoard)
 * [Installing firmware](HowToInstallTheFirmware)
