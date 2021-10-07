@@ -1,5 +1,5 @@
-### [Home](https://github.com/mist-devel/mist-board/wiki)
-### MiST User Guides
+### [Home](https://github.com/suisuisi/gamegirl/wiki)
+### User Guides
 * [What is it?](WhatIsThis)
 * [FAQ](FaQ)
 * [Board overview](TheBoard)
