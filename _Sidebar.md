@@ -78,12 +78,6 @@
 * [Arcade Core overview](CoreDocArcade)
 * [Gehstock's collection (200+ cores)](https://github.com/Gehstock/Mist_FPGA_Cores/tree/master/Arcade_MiST)
 * [Jotego's Capcom Arcades](https://github.com/jotego/jtbin)
-### Hardware add-ons
-* [Adding a power DC jack](PwrDcJack)
-* [MIDI add-on board](MidiAddon)
-* [SCART TV cable](ScartCable)
-* [USB real-time clock](UsbRtc)
-* [YPbPr/RGsB cable](YPbPr_Cable)
 ### For Core Developers
 * [Developing for MiST](HowToDevelopForTheMist)
 * [FPGA projects list](FPGA-Projects)
