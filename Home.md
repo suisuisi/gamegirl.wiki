@@ -10,4 +10,4 @@ GameGirl板与仿真无关。这是关于在 FPGA 中重新实现原始硬件本
 视频（点击查看）：
 
 
-[![Watch the video](https://github.com/suisuisi/gamegirl/blob/master/doc/%E5%B0%81%E9%9D%A2.jpg?raw=true)](https://www.bilibili.com/video/BV1th411n7aL/)
+[![Watch the video](https://github.com/suisuisi/gamegirl/blob/master/doc/%E5%B0%81%E9%9D%A2.jpg?raw=true)](https://www.bilibili.com/video/BV1Aq4y1V7HA/)
