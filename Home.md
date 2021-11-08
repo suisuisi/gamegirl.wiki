@@ -17,3 +17,5 @@ GameGirl板与仿真无关。这是关于在 FPGA 中重新实现原始硬件本
 1、https://github.com/mist-devel/mist-board
 
 2、https://github.com/ManuFerHi/SiDi-FPGA
+
+3、https://github.com/MiSTer-devel/Main_MiSTer
