@@ -11,3 +11,9 @@ GameGirl板与仿真无关。这是关于在 FPGA 中重新实现原始硬件本
 
 
 [![Watch the video](https://github.com/suisuisi/gamegirl/blob/master/doc/%E5%B0%81%E9%9D%A2.jpg?raw=true)](https://www.bilibili.com/video/BV1Aq4y1V7HA/)
+
+
+参考：
+1、https://github.com/mist-devel/mist-board
+
+2、https://github.com/ManuFerHi/SiDi-FPGA
